@@ -1,2 +1,1 @@
-# coffee-menu
-A simple page for a coffee menu
+![Coffee Menu](./images/coffee-menu.png)
